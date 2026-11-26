@@ -77,12 +77,6 @@ As permissões são controladas pelo perfil devolvido pelo serviço de autentica
 
 ### Capturas de tela
 
-Coloque as imagens do projeto na pasta `docs/screenshots/` com estes nomes:
-
-- `login.png` — captura da tela de login.
-- `painel.png` — captura do painel do administrador.
-- `agenda.png` — captura da agenda médica.
-
 ![Tela de login do CardioVida](docs/screenshots/login.png)
 
 ![Painel do CardioVida](docs/screenshots/painel.png)
@@ -98,8 +92,6 @@ Os exemplos abaixo descrevem fluxos sem usar dados reais de pacientes.
 - **Envio de documento:** a secretaria localiza a prescrição do paciente e solicita o envio por e-mail, se o documento estiver carregado e a integração estiver funcionando.
 - **Gestão:** o administrador define um período no painel, acompanha os indicadores e exporta o relatório em CSV ou PDF.
 
-Não documente cadastros reais de pacientes como dados de demonstração. Use dados fictícios somente em um ambiente de teste autorizado.
-
 ## 6. Limitações conhecidas
 
 Na análise da versão local, em 26/11/2026:
@@ -112,7 +104,3 @@ Na análise da versão local, em 26/11/2026:
 - A configuração efetiva do ambiente e os valores secretos não foram verificados.
 
 A disponibilidade dessas funções pode mudar conforme o backend e os dados configurados.
-
-### Segurança
-
-Antes de publicar o repositório, revise o README existente e o histórico do Git: foi encontrado nele um endereço de API com um possível token embutido. Se o token estiver ativo, revogue-o no serviço correspondente e remova-o do repositório e do histórico antes de compartilhar publicamente.
